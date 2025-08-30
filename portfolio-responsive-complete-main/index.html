@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- =====BOX ICONS===== -->
+  <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+  <title>Portfolio | P.Navya Teja Sri</title>
+</head>
+<body>
+  <!--===== HEADER =====-->
+  <header class="l-header">
+    <nav class="nav bd-grid">
+      <div>
+        <a href="#" class="nav__logo">NAVYA</a>
+      </div>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="#education" class="nav__link">Education</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="nav__toggle" id="nav-toggle">
+        <i class='bx bx-menu'></i>
+      </div>
+    </nav>
+  </header>
+
+  <main class="l-main">
+    <!--===== HOME =====-->
+    <section class="home bd-grid" id="home">
+      <div class="home__data">
+        <h1 class="home__title">Hi,<br>I'm 
+          <span class="home__title-color">Navya</span><br> AI Student
+        </h1>
+        <a href="#contact" class="button">Contact Me</a>
+      </div>
+
+      <div class="home__social">
+        <a href="#" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
+        <a href="#" class="home__social-icon"><i class='bx bxl-github'></i></a>
+        <a href="#" class="home__social-icon"><i class='bx bxl-twitter'></i></a>
+      </div>
+    </section>
+
+    <!--===== ABOUT =====-->
+    <section class="about section" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about__container bd-grid">
+        <div>
+          <h2 class="about__subtitle">I’m Navya</h2>
+          <p class="about__text">
+            I am pursuing B.Tech in Artificial Intelligence (2022–2026) at ISTS Women's Engineering College, JNTUK.  
+            I am passionate about learning new technologies, solving problems, and applying AI concepts in real-world projects.  
+            My goal is to build a career in technology and contribute with innovative solutions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--===== SKILLS =====-->
+    <section class="skills section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills__container bd-grid">          
+        <div>
+          <h2 class="skills__subtitle">Technical Skills</h2>
+          <div class="skills__data">
+            <div class="skills__names"><i class='bx bxl-python skills__icon'></i><span class="skills__name">Python</span></div>
+            <div class="skills__bar skills__python"></div><div><span class="skills__percentage">80%</span></div>
+          </div>
+          <div class="skills__data">
+            <div class="skills__names"><i class='bx bxl-html5 skills__icon'></i><span class="skills__name">HTML5</span></div>
+            <div class="skills__bar skills__html"></div><div><span class="skills__percentage">90%</span></div>
+          </div>
+          <div class="skills__data">
+            <div class="skills__names"><i class='bx bxl-css3 skills__icon'></i><span class="skills__name">CSS3</span></div>
+            <div class="skills__bar skills__css"></div><div><span class="skills__percentage">85%</span></div>
+          </div>
+          <div class="skills__data">
+            <div class="skills__names"><i class='bx bxs-data skills__icon'></i><span class="skills__name">SQL</span></div>
+            <div class="skills__bar skills__sql"></div><div><span class="skills__percentage">70%</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--===== EDUCATION =====-->
+    <section class="education section" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="bd-grid">
+        <p><b>B.Tech (AI)</b> - ISTS Women's Engineering College, JNTUK (2022-2026) – 68%</p>
+        <p><b>Intermediate (MPC)</b> - Aditya Junior College, Rajahmundry (2020-2022) – 70%</p>
+        <p><b>SSC</b> - Sri Harshavardhana School, Rajahmundry (2019-2020) – 92%</p>
+      </div>
+    </section>
+
+    <!--===== PROJECTS =====-->
+    <section class="work section" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="work__container bd-grid">
+        <div class="work__img">
+          <h3>Online Library (Backend)</h3>
+          <p>Developed a library management system backend that allows users to manage books, track borrowing history, and automate database operations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--===== CONTACT =====-->
+    <section class="contact section" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact__container bd-grid">
+        <form action="" class="contact__form">
+          <input type="text" placeholder="Name" class="contact__input">
+          <input type="email" placeholder="Email" class="contact__input">
+          <textarea placeholder="Your Message" class="contact__input"></textarea>
+          <input type="submit" value="Send Message" class="contact__button button">
+        </form>
+      </div>
+      <div style="text-align:center; margin-top:15px;">
+        <p><b>Email:</b> padalanavya1@gmail.com</p>
+        <p><b>Phone:</b> +91 76719 89698</p>
+      </div>
+    </section>
+  </main>
+
+  <!--===== FOOTER =====-->
+  <footer class="footer">
+    <p class="footer__title">Navya</p>
+    <div class="footer__social">
+      <a href="#" class="footer__icon"><i class='bx bxl-facebook'></i></a>
+      <a href="#" class="footer__icon"><i class='bx bxl-instagram'></i></a>
+      <a href="#" class="footer__icon"><i class='bx bxl-twitter'></i></a>
+    </div>
+    <p class="footer__copy">&#169; 2025 Navya. All rights reserved.</p>
+  </footer>
+
+  <!--===== SCROLL REVEAL =====-->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <!--===== MAIN JS =====-->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
